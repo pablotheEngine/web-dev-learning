@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>No Blemish</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* FIXED BODY */
+body {
+  background: #f9d342;
+}
+
+/* CENTER MAIN CONTENT ONLY */
+.container {
+  background: #f6bb0a;
+  width: 1100px;
+  border-radius: 10px;
+  padding: 40px;
+  margin: 60px auto;   /* centers horizontally */
+  position: relative;
+  overflow: hidden;
+}
+
+
+header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+nav {
+  margin-left: auto;   /* pushes nav to the far right */
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 30px;
+  color: #333;
+  font-size: 14px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left {
+  width: 45%;
+}
+
+.left h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: 14px;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #e4ebe7;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: black;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.right {
+  width: 50%;
+  position: relative;
+}
+
+.image-wrapper {
+  background: #d9c5b2;
+  border-radius: 50px 50px 0 50px;
+  padding: 20px;
+  position: relative;
+}
+
+.image-wrapper img {
+  width: 100%;
+  border-radius: 30px;
+}
+
+.decor-circle {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: #f9d342;
+  border-radius: 50%;
+  top: -40px;
+  right: -40px;
+}
+
+.small-dot {
+  width: 10px;
+  height: 10px;
+  background: #f9d342;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.dot1 { top: 100px; left: -20px; }
+.dot2 { bottom: 50px; right: 100px; }
+
+/* FOOTER */
+footer {
+  background: #f6bb0a;
+  color: black;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-links {
+  margin: 20px 0;
+}
+
+.footer-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f9d342;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 13px;
+  color: black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <header>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="left">
+      <h1>NO<br>BLEMISH</h1>
+      <p>
+        Embrace your skin’s natural beauty.
+        Own your style. Be uniquely fabulous.
+      </p>
+
+      <div class="form-group">
+        <input type="text" placeholder="Name">
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="Email">
+      </div>
+      <button>Login</button>
+    </div>
+
+    <div class="right">
+      <div class="decor-circle"></div>
+      <div class="image-wrapper">
+        <img src="https://www.herbaldynamicsbeauty.com/cdn/shop/articles/daily_guide_to_better_skincare_2000x.jpg?v=1624918418" alt="Beauty Model">
+      </div>
+      <div class="small-dot dot1"></div>
+      <div class="small-dot dot2"></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER UNDER EVERYTHING -->
+<footer>
+  <div class="footer-content">
+    <h2>NO BLEMISH</h2>
+    <div class="footer-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>419 No Blemish Street | noblemish@gmail.com | +234 419 419 419</p>
+    <div class="footer-bottom">
+      © 2026 NO BLEMISH. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

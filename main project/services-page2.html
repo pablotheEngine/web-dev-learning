@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>No Blemish - Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background:  #f9d342;
+  color: black;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+  background: #f9d342;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 25px;
+  color: black;
+  font-size: 14px;
+}
+
+nav a.active {
+  color: black;
+}
+
+/* Shop Banner */
+.shop-banner {
+  background: #f6bb0a;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.shop-banner h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 500;
+}
+
+/* Product Grid */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+  padding: 60px 100px;
+}
+
+.product {
+  background: transparent;
+  border: 2px solid black;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.product img {
+  width: 140px;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.product h3 {
+  margin-bottom: 8px;
+}
+
+.product p {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.cart {
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.product:hover {
+  background: black;
+  color: white;
+}
+
+.product:hover p {
+  color: #f9d342;
+}
+
+.cart {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #f6bb0a;
+  color: black;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cart:hover {
+  background: black;
+  color: #f6bb0a;
+}
+
+/* PAGINATION */
+.pagination {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.pagination a {
+  display: inline-block;
+  margin: 0 6px;
+  padding: 8px 16px;
+  border: 2px solid black;
+  color: black;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.pagination a:hover {
+  background: black;
+  color: white;
+}
+
+.pagination a.active {
+  background: black;
+  color: white;
+}
+
+.pagination a.disabled {
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+/* FOOTER */
+footer {
+  background: #f6bb0a;
+  color: black;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-links {
+  margin: 20px 0;
+}
+
+.footer-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f9d342;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 13px;
+  color: black;
+}
+
+
+</style>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">NO BLEMISH</div>
+    <nav>
+      <a class="active" href="home.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      
+    </nav>
+  </header>
+
+  <!-- Shop Banner -->
+  <section class="shop-banner">
+    <h1>SHOP</h1>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a">
+      <h3>Anti-aging Cream</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1580870069867-74c57ee1bb07">
+      <h3>Cream Applicator</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd">
+      <h3>Firming Toner</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+
+    <div class="product">
+      <img src="https://www.kissreadylips.com/cdn/shop/products/chia_glowing_tan_oil.png?v=1613530778">
+      <h3>Deodorant Stick</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad">
+      <h3>Hair Shampoo</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+
+     <div class="product">
+      <img src="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1651084881-good-genes-1651084867.png?crop=1xw:1xh;center,top&resize=980:*">
+      <h3>Good Genes</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+ <div class="product">
+      <img src="https://s1.r29static.com/bin/entry/225/x/1776489/image.png">
+      <h3>Booty Juice</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273">
+      <h3>Peach Moisturizer</h3>
+
+      <div class="product-info">
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+    </div>
+    
+ <div class="product">
+      <img src="https://reviewed-com-res.cloudinary.com/image/fetch/s--BpkZKG1L--/b_white,c_limit,cs_srgb,f_auto,fl_progressive.strip_profile,g_center,q_auto,w_972/https://reviewed-production.s3.amazonaws.com/1601565190053/lead.jpg">
+      <h3>Knuckles</h3>
+      <p>$ 30.00</p>  
+      <span class="cart">BUY</span>
+    </div>
+ <div class="product">
+      <img src="https://www.dermstore.com/images?url=https://static.thcdn.com/productimg/original/11174178-1625306470592034.jpg&format=webp&auto=avif&width=640&height=640&fit=crop">
+      <h3>Exfoliating</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+ <div class="product">
+      <img src="https://www.orogoldcosmetics.com/wp-content/uploads/2023/07/skincare-ingredients-cleopatra-nano-scaled.jpg">
+      <h3>Beauty cream</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+    </div>
+ <div class="product">
+      <img src="https://www.orogoldcosmetics.com/wp-content/uploads/2024/06/beauty-guide-24K-MULTI-VITAMIN-DEEP-PEELING-MANDELIC-ACID-2.jpg">
+      <h3>Oro Gold</h3>
+      <p>$ 30.00</p>
+      <span class="cart">BUY</span>
+ </div>
+  </section>
+
+  <div class="pagination">
+  <a href="services.html">← Previous</a>
+  <a href="services.html">1</a>
+  <a href="services-page2.html" class="active">2</a>
+</div>
+
+  <!-- FOOTER UNDER EVERYTHING -->
+<footer>
+  <div class="footer-content">
+    <h2>NO BLEMISH</h2>
+    <div class="footer-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>419 No Blemish Street | noblemish@gmail.com | +234 419 419 419</p>
+    <div class="footer-bottom">
+      © 2026 NO BLEMISH. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
